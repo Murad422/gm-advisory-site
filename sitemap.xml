@@ -2,14 +2,72 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://gm-deal-advisory.onrender.com/</loc>
-    <lastmod>2026-07-31</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://gm-deal-advisory.onrender.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gm-deal-advisory.onrender.com/en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gm-deal-advisory.onrender.com/"/>
   </url>
   <url>
     <loc>https://gm-deal-advisory.onrender.com/en.html</loc>
-    <lastmod>2026-07-31</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://gm-deal-advisory.onrender.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gm-deal-advisory.onrender.com/en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gm-deal-advisory.onrender.com/"/>
+  </url>
+  <url>
+    <loc>https://gm-deal-advisory.onrender.com/ru/about.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gm-deal-advisory.onrender.com/ru/about.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gm-deal-advisory.onrender.com/en/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gm-deal-advisory.onrender.com/en/about.html"/>
+  </url>
+  <url>
+    <loc>https://gm-deal-advisory.onrender.com/en/about.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gm-deal-advisory.onrender.com/ru/about.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gm-deal-advisory.onrender.com/en/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gm-deal-advisory.onrender.com/ru/about.html"/>
+  </url>
+  <url>
+    <loc>https://gm-deal-advisory.onrender.com/ru/ma-advisory.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gm-deal-advisory.onrender.com/ru/ma-advisory.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gm-deal-advisory.onrender.com/en/ma-advisory.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gm-deal-advisory.onrender.com/en/ma-advisory.html"/>
+  </url>
+  <url>
+    <loc>https://gm-deal-advisory.onrender.com/en/ma-advisory.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gm-deal-advisory.onrender.com/ru/ma-advisory.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gm-deal-advisory.onrender.com/en/ma-advisory.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gm-deal-advisory.onrender.com/ru/ma-advisory.html"/>
+  </url>
+  <url>
+    <loc>https://gm-deal-advisory.onrender.com/ru/business-valuation.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gm-deal-advisory.onrender.com/ru/business-valuation.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gm-deal-advisory.onrender.com/en/business-valuation.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gm-deal-advisory.onrender.com/en/business-valuation.html"/>
+  </url>
+  <url>
+    <loc>https://gm-deal-advisory.onrender.com/en/business-valuation.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gm-deal-advisory.onrender.com/ru/business-valuation.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gm-deal-advisory.onrender.com/en/business-valuation.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gm-deal-advisory.onrender.com/ru/business-valuation.html"/>
+  </url>
+  <url>
+    <loc>https://gm-deal-advisory.onrender.com/ru/business-architecture.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gm-deal-advisory.onrender.com/ru/business-architecture.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gm-deal-advisory.onrender.com/en/business-architecture.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gm-deal-advisory.onrender.com/en/business-architecture.html"/>
+  </url>
+  <url>
+    <loc>https://gm-deal-advisory.onrender.com/en/business-architecture.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gm-deal-advisory.onrender.com/ru/business-architecture.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gm-deal-advisory.onrender.com/en/business-architecture.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gm-deal-advisory.onrender.com/ru/business-architecture.html"/>
   </url>
 </urlset>
